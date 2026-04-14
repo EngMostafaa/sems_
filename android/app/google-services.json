@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "400458791502",
+    "project_id": "appointments-app-fd479",
+    "storage_bucket": "appointments-app-fd479.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:400458791502:android:f4e62679aa1fea7036611f",
+        "android_client_info": {
+          "package_name": "com.example.appointmentsapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "400458791502-5745dukao790p31e262ap8aa3s2kc4ce.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.appointmentsapp",
+            "certificate_hash": "d6b8c37fd3c9383b005c4be58194d9973bb7d268"
+          }
+        },
+        {
+          "client_id": "400458791502-qkvukvdoc5k27d8v68fftaof0rs53pei.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2NTK3F2c707KnFbasrGvepRUxTOet7LM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "400458791502-qkvukvdoc5k27d8v68fftaof0rs53pei.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:400458791502:android:001c92fe300a623436611f",
+        "android_client_info": {
+          "package_name": "com.example.sems_"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "400458791502-qkvukvdoc5k27d8v68fftaof0rs53pei.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2NTK3F2c707KnFbasrGvepRUxTOet7LM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "400458791502-qkvukvdoc5k27d8v68fftaof0rs53pei.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
